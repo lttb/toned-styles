@@ -1,0 +1,12 @@
+{
+  "name": "@toned/core",
+  "version": "0.0.9",
+  "author": "Kenzhaev Artur",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lttb/toned.git",
+    "directory": "@toned/core"
+  }
+}
