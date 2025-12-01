@@ -1,0 +1,16 @@
+{
+  "name": "@toned/react",
+  "version": "0.0.8",
+  "author": "Kenzhaev Artur",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lttb/toned.git",
+    "directory": "@toned/react"
+  },
+  "peerDependencies": {
+    "@toned/core": "workspace:~",
+    "react": ">=18"
+  }
+}
